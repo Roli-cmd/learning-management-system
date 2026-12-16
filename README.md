@@ -80,3 +80,12 @@ The Learning Management System (LMS) is a web-based application designed to stre
 </p>
 
 Now that we are successfully authenticated, the system routes us to the Admin Dashboard. As you can see at the top, it dynamically displays the user's data: 'Welcome, Admin: Admin Alex (A3001)’. This is a perfect example of Inheritance and Polymorphism in action. The system took the generic User object that logged in, recognized that its specific type is an Admin (a subclass of User), and dynamically generated this specific administrative view. If a Student had logged in, they would see a completely different dashboard, even though the login process is the same. Furthermore, the name 'Admin Alex' and the ID 'A3001' are being retrieved using Encapsulation. The dashboard accesses these private variables through secure getter methods from the User class, ensuring the data remains protected.
+
+<p align="center">
+  <img src="User%20Interface/welcome%20Admin%20Alex.png" alt="Welcome Admin Alex" width="500" />
+</p>
+
+
+
+
+
