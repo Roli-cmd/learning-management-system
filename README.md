@@ -71,3 +71,14 @@ The Learning Management System (LMS) is a web-based application designed to stre
 </p>
 ### System Demonstration
 **Discussion:** Let's move into the system demonstration. I will begin by showing the login and authentication process, specifically for the Admin role. Here you can see the Java GUI I built for the LMS User Login. In the background, this connects directly to our Object-Oriented design.
+## User Interface
+
+<h3 align="center">Admin Portal</h3>
+<p align="center">
+  <img src="User%20Interface/Admin%20Portal.png" alt="Admin Portal" width="500" />
+</p>
+
+<h3 align="center">Admin Dashboard</h3>
+<p align="center">
+  <img src="User%20Interface/Admin%20Dashboard.png" alt="Admin Dashboard" width="500" />
+</p>
