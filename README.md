@@ -62,10 +62,7 @@ The Learning Management System (LMS) is a web-based application designed to stre
 
 ### Activity Diagram
 ![Activity Diagram](diagrams/Activity%20Diagram%20LMS.drawio.png)
-## User Interface
 
-### Admin Portal
-![Admin Portal](User%20Interface/Admin%20Portal.png)
 <h2 align="center">User Interface</h2>
 <h3 align="center">Admin Portal</h3>
 
