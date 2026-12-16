@@ -158,83 +158,15 @@ public class Student extends User {
     }
 
     // =====================================================================
-    // SUBMIT ASSIGNMENT (FIXED SQL AND ADDED TEACHER_ID FETCH)
+    // SUBMIT ASSIGNMENT (UPDATED TO USE NEW GUI)
     // =====================================================================
     public void submitAssignment() {
-        String assignmentId = JOptionPane.showInputDialog(null, "Enter Assignment ID (e.g., ASG01):", "Submit Assignment", JOptionPane.QUESTION_MESSAGE);
-        if (assignmentId == null || assignmentId.trim().isEmpty()) return;
-
-        // 1. Verify the assignment exists and get the teacher_id to prevent DB crash
-        String teacherId = null;
-        String courseId = null;
-        String checkAsgQuery = "SELECT teacher_id, course_id FROM assignment WHERE id = ?";
-        
-        try (Connection conn = DatabaseConnection.getConnection();
-             PreparedStatement pstmt = conn.prepareStatement(checkAsgQuery)) {
-            pstmt.setString(1, assignmentId.trim());
-            try (ResultSet rs = pstmt.executeQuery()) {
-                if (rs.next()) {
-                    teacherId = rs.getString("teacher_id");
-                    courseId = rs.getString("course_id");
-                } else {
-                    JOptionPane.showMessageDialog(null, "Assignment ID not found. Please check the ID.", "Error", JOptionPane.ERROR_MESSAGE);
-                    return;
-                }
-            }
-        } catch (Exception ex) {
-            JOptionPane.showMessageDialog(null, "Database Error: " + ex.getMessage(), "Error", JOptionPane.ERROR_MESSAGE);
-            return;
-        }
-
-        // 2. Check if the student is already enrolled in this course
-        String checkEnrollQuery = "SELECT 1 FROM course_enrollments WHERE student_id = ? AND course_id = ?";
-        try (Connection conn = DatabaseConnection.getConnection();
-             PreparedStatement pstmt = conn.prepareStatement(checkEnrollQuery)) {
-            pstmt.setString(1, this.studentId);
-            pstmt.setString(2, courseId);
-            try (ResultSet rs = pstmt.executeQuery()) {
-                if (!rs.next()) {
-                    JOptionPane.showMessageDialog(null, "You are not enrolled in the course for this assignment (" + courseId + ").", "Access Denied", JOptionPane.ERROR_MESSAGE);
-                    return;
-                }
-            }
-        } catch (Exception ex) {
-             JOptionPane.showMessageDialog(null, "Database Error: " + ex.getMessage(), "Error", JOptionPane.ERROR_MESSAGE);
-             return;
-        }
-
-        // 3. Prompt for submission content (URL/Link)
-        String content = JOptionPane.showInputDialog(null, "Enter Submission URL/Link:", "Submit Assignment", JOptionPane.QUESTION_MESSAGE);
-        if (content == null || content.trim().isEmpty()) return;
-
-        // 4. Insert into database (Corrected columns based on your screenshot)
-        String insertQuery = "INSERT INTO submission (teacher_id, content, submission_date, status, assignment_id, student_id) VALUES (?, ?, ?, ?, ?, ?)";
-
-        try (Connection conn = DatabaseConnection.getConnection();
-             PreparedStatement pstmt = conn.prepareStatement(insertQuery)) {
-
-            java.sql.Timestamp currentDate = new java.sql.Timestamp(System.currentTimeMillis());
-
-            pstmt.setString(1, teacherId);
-            pstmt.setString(2, content.trim());
-            pstmt.setTimestamp(3, currentDate);
-            pstmt.setString(4, "SUBMITTED");
-            pstmt.setString(5, assignmentId.trim());
-            pstmt.setString(6, this.studentId);
-
-            int rowsInserted = pstmt.executeUpdate();
-            if (rowsInserted > 0) {
-                JOptionPane.showMessageDialog(null, "Assignment submitted successfully!", "Success", JOptionPane.INFORMATION_MESSAGE);
-            }
-
-        } catch (Exception ex) {
-            ex.printStackTrace();
-            JOptionPane.showMessageDialog(null, "Database Error: " + ex.getMessage(), "Error", JOptionPane.ERROR_MESSAGE);
-        }
+        // This calls the new window that automatically pulls the course_id
+        SubmitAssignment.showDialog(this);
     }
 
     // =====================================================================
-    // VIEW GRADES (Fixed to actually query the database!)
+    // VIEW GRADES
     // =====================================================================
     public void viewGrades() {
         String query = "SELECT c.name AS course_name, c.code AS course_code, g.grade, g.feedback, g.graded_date " +
