@@ -564,3 +564,16 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
   </tr>
 </table>
 
+<div align="center">
+  <img src="User%20Interface/submited%20ass%20student.png" alt="submited ass student.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      Here we are again in Janet's portal. Notice her email is still listed as the dynamically bound <code>jante.row@univ.edu</code> from our database. This time, instead of uploading a physical file, Janet is submitting a cloud link. She clicks <b>'Submit Assignment'</b> and enters a OneDrive URL: <code>www.onedrive.com</code>.
+    </td>
+  </tr>
+</table>
