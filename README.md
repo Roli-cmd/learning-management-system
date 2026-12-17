@@ -358,5 +358,20 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
   </tr>
 </table>
 
+<div align="center">
+  <img src="User%20Interface/back%20menu%20teacher.png" alt="back menu teacher.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      The final feature in the Teacher Portal is the <b>'Grade Student Submission'</b> module. I'll click the button, and the system immediately launches this custom grading dashboard.
+    </td>
+  </tr>
+</table>
+
+
 
 
