@@ -453,4 +453,18 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+<div align="center">
+  <img src="User%20Interface/input%20student%20class%20link.png" alt="input student class link.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      Let's look at what happens if a student tries to enroll in a course they are already taking. I'll click <b>'Join Class'</b> again and enter <code>'c101'</code>. But this time, instead of a standard success message, the system presents this specific dialog. This is a prime example of <b>Defensive Programming</b>. If we hadn't implemented this check, trying to insert a duplicate record would trigger a primary key constraint violation in our MySQL database, resulting in an ugly error or an application crash. Instead, the <code>Course.enrollStudent()</code> method executes a preliminary <code>SELECT</code> query against the <code>course_enrollments</code> table. When it detects that Jane Doe's <code>student_id</code> already exists for <code>course_id</code> <code>C101</code>, it executes an early return, safely halting the process.
+    </td>
+  </tr>
+</table>
+
 
