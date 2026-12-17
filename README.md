@@ -481,3 +481,17 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
   </tr>
 </table>
 
+<div align="center">
+  <img src="User%20Interface/view%20course%20material.png" alt="view course material.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      From the Student Dashboard, Jane can click <b>'View Course Materials'</b>. This opens a comprehensive window displaying all materials available to her. Notice that this table combines materials from multiple courses she is enrolled in, such as <code>C101</code> and <code>C102</code>. If Jane accidentally selects the <code>'No File'</code> row and clicks <b>'Download Selected Material'</b>, the system doesn't crash. Our code utilizes <b>Defensive Programming</b>. It first checks if the byte array retrieved from the database's <code>BLOB</code> column is <code>null</code> or empty. If it is, the system gracefully intercepts the action and displays a polite message saying, <b>'No file was uploaded for this material,'</b> preventing a <code>NullPointerException</code>.
+    </td>
+  </tr>
+</table>
+
