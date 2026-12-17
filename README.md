@@ -85,9 +85,9 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
 
 
 <div align="center">
-  <img src="User%20Interface/Admin%20Dashboard.png" alt="Admin Class Link Prompt" width="650">
+  <img src="User%20Interface/Admin%20Dashboard.png" alt="Admin Class Link Prompt" width="500">
   <br><br>
-  <img src="User%20Interface/Admin%20Class%20Link.png" alt="Admin Class Link Details" width="650">
+  <img src="User%20Interface/Admin%20Class%20Link.png" alt="Admin Class Link Details" width="500">
 </div>
 
 <br>
