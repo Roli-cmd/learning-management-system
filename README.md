@@ -116,6 +116,20 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
 
 </p>
 
+## Teacher Portal Workflow
 
+<div align="center">
+  <img src="User%20Interface/teacher%20portal.png" alt="teacher portal.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      Next, let's demonstrate the <b>Teacher Portal</b> workflow. Starting from the shared LMS User Login GUI, I enter the faculty credentials using <code>smith@univ.edu</code> and click <b>Login</b>. Behind the scenes, our authentication controller validates the credentials and returns a generic <code>User</code> reference. Because of Inheritance and Polymorphism, the application identifies the runtime type as a <code>Teacher</code> subclass and dynamically routes the session to the Teacher Portal rather than the Admin or Student view.
+    </td>
+  </tr>
+</table>
 
 
