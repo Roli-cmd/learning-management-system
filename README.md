@@ -522,3 +522,17 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+<div align="center">
+  <img src="User%20Interface/download%20selected%20ass.png" alt="download selected ass.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      After selecting an assignment from the list and clicking <b>'Download Selected Assignment File'</b>, the system launches this native <b>Save File</b> dialog. This is a <code>JFileChooser</code> component configured specifically in <code>SAVE_DIALOG</code> mode. This highlights <b>OOSD Principles: Dynamic File Naming &amp; UX</b>. From a Software Design perspective, notice that the <b>File Name</b> field is automatically pre-filled with <code>'Lab_2_XX.txt'</code>. This is a deliberate UX choice. Behind the scenes, the system took the Assignment Title (<code>'Lab 2 XX'</code>), replaced the spaces with underscores to ensure it's a valid file name across all operating systems, and appended the correct file extension. This saves the user from having to type out a name manually.
+    </td>
+  </tr>
+</table>
+
