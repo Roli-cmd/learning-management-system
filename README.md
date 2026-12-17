@@ -209,3 +209,16 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+<div align="center">
+  <img src="User%20Interface/Upload%20Material.png" alt="Upload Material.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      Next, let's look at the <b>'Upload Course Material'</b> feature. Instructors need a way to distribute syllabi, lecture slides, and reading materials to their students. When I click the button, an input dialog prompts me for the Course ID. I'll enter <code>'c101'</code>. From an Object-Oriented Design perspective, this step highlights <b>Code Reusability</b> and the <b>Separation of Concerns</b>. When I hit <b>OK</b>, the system verifies the course exists and then launches a separate window called the <code>ManageMaterialsFrame</code>. We designed this frame to be completely decoupled from the main Teacher Portal. In fact, we reuse this exact same <code>ManageMaterialsFrame</code> in the Admin dashboard as well. This means we only had to write the material management UI and database logic once, adhering to the <b>DRY principle</b>.
+    </td>
+  </tr>
+</table>
