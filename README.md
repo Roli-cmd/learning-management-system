@@ -418,7 +418,6 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
   <img src="User%20Interface/student%20portal.png" alt="student portal.png" width="650">
 </div>
 
-<br>
 
 <table align="center" width="650">
   <tr>
