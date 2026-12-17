@@ -302,5 +302,18 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
   </tr>
 </table>
 
+<div align="center">
+  <img src="User%20Interface/cretae%20assignment.png" alt="cretae assignment.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      In this module, we are managing the <b>Assignment Blueprints</b> for Dr. Smith. The <code>JTable</code> displays all existing assignments linked to her Teacher ID, showing the Due Date, Course, and whether a reference file is attached. Let's create a new one by clicking the <b>'Add Assignment'</b> button.
+    </td>
+  </tr>
+</table>
 
 
