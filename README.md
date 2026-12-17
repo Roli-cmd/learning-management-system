@@ -222,3 +222,16 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+<div align="center">
+  <img src="User%20Interface/upload%20material%20UI.png" alt="upload material UI.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      After entering the Course ID from the Teacher Portal, we are now presented with the <b>Manage Course Materials</b> window for <b>'Object-Oriented Programming'</b>. From an Object-Oriented Design perspective, this window demonstrates the <b>Model-View-Controller (MVC) pattern</b>. The <code>DefaultTableModel</code> acts as our model, holding the data, while the <code>JTable</code> acts as the view. Notice that the <code>DefaultTableModel</code> is specifically configured so that <code>isCellEditable</code> returns <code>false</code>. This encapsulates our data integrity—users can't accidentally click a cell and modify the text on the screen; any changes must go through the proper database channels.
+    </td>
+  </tr>
+</table>
