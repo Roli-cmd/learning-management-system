@@ -288,5 +288,19 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+<div align="center">
+  <img src="User%20Interface/view%20material.png" alt="view material.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      Let's demonstrate the <b>'View / Download File'</b> functionality. I'll select the latest <code>'OOP Part 1'</code> presentation and click the button. Once the bytes are retrieved, Java cannot open them directly from memory. So, the code creates a temporary file on the local hard drive using <code>File.createTempFile()</code>. It sanitizes the title so it's safe for a filename, and writes the byte array to this temp file using <code>Files.write()</code>.
+    </td>
+  </tr>
+</table>
+
 
 
