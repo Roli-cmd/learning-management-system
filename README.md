@@ -157,4 +157,16 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+<div align="center">
+  <img src="User%20Interface/link%20copy.png" alt="link copy.png" width="650">
+</div>
 
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      To make the user experience as seamless as possible, we provided a <b>'Copy Link'</b> button. Let's click it now. As soon as the button is clicked, you can see a secondary popup confirming that the <b>'Link copied to clipboard!'</b>. Notice that this entire interaction is handled within the shared <code>Course.showClassLinkDialog()</code> method. Because this method is completely self-contained, we don't have to write custom clipboard logic in the Teacher, Student, and Admin classes. This separation of concerns keeps the codebase clean, maintainable, and adheres to the <b>DRY—Don't Repeat Yourself—</b>principle.
+    </td>
+  </tr>
+</table>
