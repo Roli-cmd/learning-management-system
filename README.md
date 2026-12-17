@@ -235,3 +235,16 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+<div align="center">
+  <img src="User%20Interface/input%20material.png" alt="input material.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      Let's demonstrate the file upload workflow. From the Manage Materials window, I will click <b>'Upload New Material'</b>. Immediately, the system initiates a step-by-step data collection process, starting with this prompt for the Material Title. From a Software Design perspective, notice the text inside the dialog: <b>'Course: Object-Oriented Programming [C101]'</b>. This is <b>Dynamic Context</b>. The <code>ManageMaterialsFrame</code> passed the specific <code>courseId</code> and <code>courseName</code> into the <code>UploadMaterial</code> class. By displaying this, we ensure the instructor knows exactly which course they are uploading to, preventing accidental uploads to the wrong class. This is a crucial User Experience consideration.
+    </td>
+  </tr>
+</table>
