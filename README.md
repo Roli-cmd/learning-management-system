@@ -84,7 +84,7 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
 <p align="center">
   <img src="User%20Interface/welcome%20Admin%20Alex.png" alt="Welcome Admin Alex" width="500" />
 </p>
-## Admin Interactive Features
+
 
 <p align="center">
   <img src="User%20Interface/Admin%20Class%20Link.png" alt="Admin Class Link" width="700">
