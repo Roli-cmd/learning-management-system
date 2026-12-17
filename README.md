@@ -99,6 +99,21 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+## View Class Link (Admin)
+
+<div align="center">
+  <img src="User%20Interface/input%20class%20link.png" alt="Input Class Link" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      I am now going to demonstrate the <b>'View Class Link'</b> functionality. As an Admin, I need to be able to retrieve course links without being formally enrolled in the class, unlike a student. When I click the button, it triggers an action listener that calls <code>JoinClasses.openClassLinkAsAdmin()</code>. Continuing from the Admin Dashboard, I have entered the Course ID <b>'C101'</b>. The system has successfully queried the database and is now displaying the <b>Course Details</b> dialog.
+    </td>
+  </tr>
+</table>
 </p>
 
 
