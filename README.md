@@ -344,4 +344,19 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
   </tr>
 </table>
 
+<div align="center">
+  <img src="User%20Interface/ass%20success.png" alt="ass success.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      After clicking <b>OK</b> on the assignment creation form, we are immediately presented with this <b>Success Confirmation</b> dialog. This is a critical User Experience feature. Instead of leaving the user guessing if the form submission worked, the system provides immediate, visual feedback. This also highlights the <b>Event-Driven Architecture</b> of Java Swing. Once the database confirms the insert, the <code>UploadAssignment</code> class fires off this <code>JOptionPane</code>. When I click <b>'OK'</b> to dismiss this message, it triggers a crucial follow-up action in the background. The system automatically calls the <code>loadData()</code> method on the main <code>JTable</code>.
+    </td>
+  </tr>
+</table>
+
+
 
