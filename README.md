@@ -274,3 +274,19 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+
+<div align="center">
+  <img src="User%20Interface/selected%20material.png" alt="selected material.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      Finally, we reach the last step of our upload workflow: the <b>File Selection</b> dialog. As you can see, the system has launched a <code>JFileChooser</code>. I will navigate to my Downloads folder and select <code>'OOP 1.pptx'</code>, then click <b>'Open'</b>. From a Software Design perspective, notice the <b>'Files of Type'</b> dropdown at the bottom. It says <code>'PowerPoint (*.pptx)'</code>. Remember in the previous step when we selected <code>'PPTX'</code> from the dropdown? The code dynamically used that choice to apply a <code>FileNameExtensionFilter</code> to this file chooser. This is brilliant UX because it hides all irrelevant files, preventing the user from accidentally selecting a PDF or an image.
+    </td>
+  </tr>
+</table>
+
+
