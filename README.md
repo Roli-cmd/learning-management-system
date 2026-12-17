@@ -144,4 +144,17 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+<div align="center">
+  <img src="User%20Interface/joined%20class.png" alt="joined class.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      You might notice this dialog looks identical to the one we saw in the Admin dashboard, and that is by design. This highlights a core Object-Oriented principle: <b>Code Reusability</b>. Instead of hardcoding a new popup window for Teachers, we reused the exact same <code>Course.showClassLinkDialog()</code> method. The UI remains consistent across roles, which improves user experience, while the heavy lifting is handled by the backend.
+    </td>
+  </tr>
+</table>
 
