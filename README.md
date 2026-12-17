@@ -183,3 +183,16 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+<div align="center">
+  <img src="User%20Interface/input%20link.png" alt="input link.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      After entering the Course ID on the previous screen, the system verified that Dr. Smith is the assigned instructor. Now, we are presented with this input dialog. Notice that the title dynamically updates to show the specific course we are editing: <b>'Object-Oriented Programming [C101]'</b>. This highlights <b>OOSD Principles &amp; User Experience (Dynamic Pre-filling)</b>. From a design perspective, look at the text field. It is <b>pre-filled</b> with the current class link that was just pulled directly from the MySQL database. This is a deliberate User Experience choice. Instead of forcing the instructor to type out the entire URL from scratch, they can simply edit or append to the existing link. This dynamic data population ensures the UI reflects the exact state of the database at all times.
+    </td>
+  </tr>
+</table>
