@@ -330,3 +330,18 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
   </tr>
 </table>
 
+<div align="center">
+  <img src="User%20Interface/ass%20ID.png" alt="ass ID.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      Here we are back in the <b>Create Assignment Blueprint</b> form. I have now completely filled out all the necessary details for a new assignment. Let's quickly review the data I've entered before I hit <b>OK</b>. Notice the <b>Assignment ID</b> has been auto-generated as <code>'ASG47'</code>. This is a design choice to ensure primary key uniqueness in our database. The <b>Course ID</b> is automatically pre-filled with <code>'C101'</code> because this form inherits the context of the course we were just managing in the background. The <b>Title</b> is set to <code>'OOP 1'</code>, and I've added a specific description. Encapsulating all these inputs within this custom <code>JDialog</code> ensures the data remains secure until we are ready to send it to the database.
+    </td>
+  </tr>
+</table>
+Notes:
+
