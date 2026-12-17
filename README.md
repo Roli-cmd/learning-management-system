@@ -373,5 +373,20 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
 </table>
 
 
+<div align="center">
+  <img src="User%20Interface/grade%20submission%20UI.png" alt="grade submission UI.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      Here we are in the <b>Grading Dashboard</b>. The table dynamically lists all student enrollments. I will select this student, <code>ST01</code>, who currently has an <code>89.00</code> in Course <code>C102</code>. To modify this, I'll click <b>'Grade Selected Student'</b>.
+    </td>
+  </tr>
+</table>
+
+
 
 
