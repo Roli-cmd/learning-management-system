@@ -467,4 +467,17 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
   </tr>
 </table>
 
+<div align="center">
+  <img src="User%20Interface/student%20copy%20link.png" alt="student copy link.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      Let's look at the interactive features within this dialog. Even though Jane is already enrolled, she still needs access to her class link. If I click the <b>'Copy Link'</b> button, you'll see a secondary popup appear confirming that the link was copied. From a Software Design perspective, this highlights the <b>DRY (Don't Repeat Yourself) principle</b>. We created this <code>showClassLinkDialog</code> method as a shared utility. Whether it's a Student enrolling for the first time, a Student who is already enrolled, a Teacher, or an Admin—the UI component is completely reused. The clipboard logic is written exactly once, making the codebase highly maintainable.
+    </td>
+  </tr>
+</table>
 
