@@ -316,4 +316,17 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
   </tr>
 </table>
 
+<div align="center">
+  <img src="User%20Interface/ass%20details.png" alt="ass_details.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      After clicking <b>'Add Assignment'</b> from the previous table, the system launches this custom form instead of a simple text prompt. We created this custom <code>JDialog</code> to allow instructors to input multiple data points simultaneously, providing a much cleaner user experience than four sequential pop-ups. From a Software Design perspective, notice that certain fields are pre-filled. The <b>Course ID</b> is already set to <code>'C101'</code>, because the system inherits the context of the course we were just managing. The <b>Assignment ID</b> is auto-generated—in this case, <code>'ASG11'</code>. This is a deliberate OOSD design choice to prevent primary key collisions in the database. By generating the ID programmatically based on the current system state, we guarantee uniqueness and take the burden off the user.
+    </td>
+  </tr>
+</table>
 
