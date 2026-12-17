@@ -387,6 +387,20 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
   </tr>
 </table>
 
+<div align="center">
+  <img src="User%20Interface/grade%20submit%20details.png" alt="grade submit details.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      When the grading form opens, notice a key User Experience and Data Integrity feature: the <b>Student ID</b> and <b>Course ID</b> fields are pre-filled and set to <code>setEditable(false)</code>. This is a deliberate Object-Oriented Design choice. It prevents the instructor from accidentally changing the student ID and saving a grade to the wrong person. The form automatically finds the current row, pre-filling the existing grade (<code>89.00</code>) and feedback, allowing for seamless edits.
+    </td>
+  </tr>
+</table>
+
 
 
 
