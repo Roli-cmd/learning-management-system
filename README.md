@@ -248,3 +248,16 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+<div align="center">
+  <img src="User%20Interface/select%20material.png" alt="select material.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      After entering the material title in the previous step, the system advances to the next part of the workflow: selecting the <b>Material Type</b>. As you can see, instead of a free-text input field, the system provides a dropdown menu containing specific, pre-defined file formats like PDF, DOCX, and PPTX. From a Software Design perspective, this dropdown is a deliberate choice to enforce <b>Data Integrity</b>. If we allowed the user to type anything they wanted, we could end up with inconsistent database entries—like someone typing 'PowerPoint' instead of 'PPTX'. By passing a predefined array of Strings into the <code>JOptionPane.showInputDialog</code> method, we encapsulate the valid inputs. The user is restricted to selecting only the correct formats, which maintains a clean and standardized database.
+    </td>
+  </tr>
+</table>
