@@ -414,6 +414,18 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+<div align="center">
+  <img src="User%20Interface/student%20portal.png" alt="student portal.png" width="650">
+</div>
 
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      Welcome to the <b>Student Portal</b>. Everything begins here at the <b>LMS - User Login</b> screen. To access the system, a student enters their institutional email and password. I'll click the customized orange <b>'Login'</b> button to authenticate. From a Software Design perspective, this window demonstrates two core OOSD principles. First, <b>Inheritance</b>. The <code>LoginFrame</code> class extends our abstract <code>BaseFrame</code> class. This means it automatically inherits standard window behaviors, sizes, and layout configurations, reducing code duplication. Second, <b>Encapsulation</b>. Notice the password field masks the characters with dots. We use Java Swing's <code>JPasswordField</code> component, and the <code>getPassword()</code> method retrieves the characters as a secure array, rather than a plain text string, enhancing security.
+    </td>
+  </tr>
+</table>
 
 
