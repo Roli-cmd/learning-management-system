@@ -439,3 +439,18 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+
+<div align="center">
+  <img src="User%20Interface/student%20join%20class.png" alt="student join class.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      Here we are in the <b>Student Portal</b>, logged in as Jane Doe. At the top, we dynamically display her details pulled from the database. To enroll in a new course, Jane will click the <b>'Join Class'</b> button. I'll enter the Course ID <code>'c101'</code> and click <b>OK</b>.
+    </td>
+  </tr>
+</table>
+
