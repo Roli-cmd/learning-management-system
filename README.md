@@ -577,3 +577,16 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+<div align="center">
+  <img src="User%20Interface/database%20ass.png" alt="database ass.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      In the previous slide, we saw Janet Row successfully submit a OneDrive link for her assignment. I am now in <b>phpMyAdmin</b> to show you the backend proof. This is the <code>submission</code> table in our <code>lms_java</code> database, and you can see the exact data we just submitted.
+    </td>
+  </tr>
+</table>
