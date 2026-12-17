@@ -196,3 +196,16 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+<div align="center">
+  <img src="User%20Interface/teacher%20main%20portal.png" alt="teacher main portal.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      As you can see, clicking <b>'Cancel'</b> immediately dismisses the popup and safely returns us to the main Teacher Portal. From an Object-Oriented Design perspective, this demonstrates robust <b>State Management</b>. When the user clicks Cancel, the <code>JOptionPane</code> returns a <code>null</code> value. Our code uses a conditional check—<code>if (newLink != null)</code>—to intercept this. Because the value is <code>null</code>, the system completely skips the <code>updateLink</code> database transaction. This ensures that no accidental data overwrites occur and maintains <b>data integrity</b>.
+    </td>
+  </tr>
+</table>
