@@ -495,3 +495,16 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
   </tr>
 </table>
 
+<div align="center">
+  <img src="User%20Interface/student%20back%20ok.png" alt="student back ok.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      Once Jane is finished viewing or downloading her course materials, she can click the <b>'OK'</b> button at the bottom of this window. As you can see, this action gracefully closes the secondary window and returns her directly to the main Student Portal dashboard. From an Object-Oriented Design perspective, this demonstrates <b>Window Hierarchy</b> and <b>Encapsulation</b>. The material window is a <code>JDialog</code> (or a secondary <code>JFrame</code>) that was instantiated by the <code>StudentGUI</code>. By using the <code>dispose()</code> method when the user clicks <b>OK</b>, we explicitly tell Java's <b>Garbage Collector</b> that this window is no longer needed, freeing up system memory. The main <code>StudentGUI</code> remains entirely unaffected because it is a separate, self-contained object.
+    </td>
+  </tr>
+</table>
