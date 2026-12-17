@@ -536,3 +536,17 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
   </tr>
 </table>
 
+<div align="center">
+  <img src="User%20Interface/dpwnloaded%20ass.png" alt="dpwnloaded ass.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      From a technical standpoint, this popup confirms that Java's <code>Files.write()</code> method successfully executed without throwing an <code>IOException</code>. Notice that the dialog dynamically displays the <b>Absolute File Path</b>—<code>C:\Users\Roli\Downloads\Lab_2_XX.txt</code>. We captured this path directly from the <code>JFileChooser</code> object and passed it into the success message. If the user's hard drive had been full, or if they had selected a restricted system folder, the <code>try-catch</code> block would have intercepted the error and displayed a red failure message instead.
+    </td>
+  </tr>
+</table>
+
