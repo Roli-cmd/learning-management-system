@@ -85,21 +85,7 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
 
 
 <div align="center">
-
- <br>
-  <img src="User%20Interface/Admin%20Class%20Link.png" alt="Admin Class Link Details" width="500">
-</div>
-
-<br>
-
-<table align="center" width="650">
-  <tr>
-    <td align="justify">
-      Let's look at the interactive features provided to the Admin. First, the <b>'Copy Link'</b> button. When clicked, it triggers an event listener that utilizes Java’s <code>Toolkit</code> and <code>Clipboard</code> classes to copy the class link to the system clipboard. Next is the <b>'Open Link'</b> button. This uses Java's <code>Desktop</code> class to interact with the host operating system and launch the link in the default web browser.
-    </td>
-  </tr>
-</table>
-## View Class Link (Admin)
+## Input Class Link (Admin)
 
 <div align="center">
   <img src="User%20Interface/input%20class%20link.png" alt="Input Class Link" width="650">
@@ -114,6 +100,20 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+ <br>
+  <img src="User%20Interface/Admin%20Class%20Link.png" alt="Admin Class Link Details" width="500">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      Let's look at the interactive features provided to the Admin. First, the <b>'Copy Link'</b> button. When clicked, it triggers an event listener that utilizes Java’s <code>Toolkit</code> and <code>Clipboard</code> classes to copy the class link to the system clipboard. Next is the <b>'Open Link'</b> button. This uses Java's <code>Desktop</code> class to interact with the host operating system and launch the link in the default web browser.
+    </td>
+  </tr>
+</table>
+
 </p>
 
 
