@@ -131,5 +131,17 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+<div align="center">
+  <img src="User%20Interface/input%20join%20class.png" alt="input join class.png" width="650">
+</div>
 
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      Screen recording showing the <b>"LMS - Teacher Portal (Dr. Smith)"</b>. The user clicks the orange <b>"Join Class"</b> button, which triggers the input dialog shown in the image. The mouse hovers over the input field. Here we see the result of the Teacher clicking the <b>'Join Class'</b> button. Dr. Smith entered the Course ID <b>'C101'</b>. The system has processed this request and is now displaying the <b>Course Details</b> dialog.
+    </td>
+  </tr>
+</table>
 
