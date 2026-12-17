@@ -401,6 +401,19 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
   </tr>
 </table>
 
+<div align="center">
+  <img src="User%20Interface/success%20confirmation.png" alt="success confirmation.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      After clicking <b>OK</b> on the grade editing form, the system instantly validates the input, executes the database transaction, and presents this <b>Success Confirmation</b> dialog. It dynamically pulls the student's ID and the formatted score to provide immediate, clear feedback to the instructor.
+    </td>
+  </tr>
+</table>
 
 
 
