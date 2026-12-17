@@ -508,3 +508,17 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+
+<div align="center">
+  <img src="User%20Interface/view%20ass%20student.png" alt="view ass student.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      Next, let's look at the <b>'View Assignments'</b> module. When Jane clicks this button, the system queries the database and populates this table with all the assignment blueprints created by her teachers. If Jane wants to view the lab instructions, she can select a row and click <b>'Download Selected Assignment File'</b>.
+    </td>
+  </tr>
+</table>
