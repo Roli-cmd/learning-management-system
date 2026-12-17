@@ -590,3 +590,17 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+
+<div align="center">
+  <img src="User%20Interface/last%20OOSD.png" alt="last OOSD.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      This demonstrates <b>OOSD Principles: MVC &amp; Read-Only State</b>. From an Object-Oriented Design perspective, this window follows the <b>MVC pattern</b>. The <code>DefaultTableModel</code> binds the SQL <code>ResultSet</code> to the <code>JTable</code> view. Notice that the table is strictly <b>Read-Only</b>—we disabled cell editing in the code. Students cannot simply click on the table and change their <code>'95'</code> to a <code>'100'</code>. Modifying grades is a privileged action restricted to the Teacher module, which demonstrates our strict <b>Role-Based Access Control (RBAC)</b>.
+    </td>
+  </tr>
+</table>
