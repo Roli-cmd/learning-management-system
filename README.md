@@ -550,3 +550,17 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
   </tr>
 </table>
 
+<div align="center">
+  <img src="User%20Interface/submit%20ass%20UI.png" alt="submit ass UI.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      This slide demonstrates how our <b>Submit Assignment</b> functionality is securely anchored to the user's authentication session. On the left, the user logs in using the email <code>jante.row@univ.edu</code>. In the database table below, you can see her specific record: User ID <code>U005</code>, Student ID <code>ST05</code>, and notice the email is exactly <code>jante.row</code>.
+    </td>
+  </tr>
+</table>
+
