@@ -426,3 +426,16 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
 </table>
 
 
+<div align="center">
+  <img src="User%20Interface/student%20login.png" alt="student login.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      After clicking the <b>'Login'</b> button, the system queries the database and successfully verifies the credentials. As you can see, this <b>Success</b> dialog confirms the authentication. Notice how it dynamically greets the user by name—<b>'Welcome, Jane Doe.'</b>—which we retrieved directly from the <code>user</code> table in the database. From an Object-Oriented Design perspective, this popup is generated using the <code>showMessage()</code> helper method that we defined in our abstract <code>BaseFrame</code> class. This adheres to the <b>Single Responsibility Principle</b>. The <code>LoginFrame</code> doesn't need to contain boilerplate code for creating message dialogs; it simply inherits that capability. This makes our code cleaner and highly reusable across the entire application.
+    </td>
+  </tr>
+</table>
