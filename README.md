@@ -170,3 +170,16 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+<div align="center">
+  <img src="User%20Interface/edit%20class%20link.png" alt="edit class link.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      Moving down the Teacher Portal, we have the <b>'Edit Class Link'</b> feature. This is essential for instructors, as it allows them to update a Zoom, Teams, or Google Meet link if the original URL expires or changes. I'll click the button, which prompts me to enter the Course ID or Course Code. Let's enter <code>'c101'</code>. From a Software Design perspective, this slide highlights <b>Access Control and Authorization</b>. In a multi-teacher system, it's critical that Dr. Smith cannot edit the class link for a course owned by a different instructor.
+    </td>
+  </tr>
+</table>
