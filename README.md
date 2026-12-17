@@ -261,3 +261,16 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+<div align="center">
+  <img src="User%20Interface/enter%20material.png" alt="enter material.png" width="650">
+</div>
+
+<br>
+
+<table align="center" width="650">
+  <tr>
+    <td align="justify">
+      Continuing our sequential upload workflow, after providing the Title and selecting the Material Type, the system now prompts the instructor to enter an optional <b>Description</b>. I'll type in <code>'OOP Part 1'</code> to give students a brief overview of what this material covers. From an Object-Oriented Design and software engineering perspective, this dialog is a great example of <b>Defensive Programming</b>. Notice the prompt explicitly says the description is <b>optional</b>.
+    </td>
+  </tr>
+</table>
