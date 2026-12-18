@@ -709,6 +709,91 @@ Read-only tables (`isCellEditable` returning `false`) and non-editable key field
 - **Defensive Programming & Data Integrity:** `PreparedStatement` is used throughout to prevent SQL injection; checks prevent duplicate enrollments, invalid grade ranges (0–100), null class links, missing files, and accidental overwrites; try-with-resources ensures connections and statements are closed automatically.
 
 
+<h2 align="center">Installation and Setup Instructions</h2>
 
+The following instructions provide a step-by-step guide for setting up the environment, configuring the database, and running the Learning Management System (LMS) on a local machine.
+
+### Prerequisites
+Before proceeding, ensure the following software is installed:
+- **Java Development Kit (JDK)** (JDK 8 or higher)
+- **Visual Studio Code** with the **Java Extension Pack** (or any Java-supported IDE such as IntelliJ IDEA or Eclipse)
+- **XAMPP** (providing MariaDB/MySQL and phpMyAdmin)
+- **MySQL JDBC Driver (Connector/J)** `.jar` file
+- **Git** (for cloning the repository)
+
+---
+
+### 1. Clone the Repository
+1. Open a terminal or command prompt.
+2. Clone the project repository using Git:
+   ```bash
+   git clone https://github.com/your-username/lms_java.git
+   ```
+3. Navigate to the project root directory:
+   ```bash
+   cd lms_java
+   ```
+4. Open the project folder in **Visual Studio Code** (or your preferred Java IDE).
+
+---
+
+### 2. Configure the Database
+1. Launch the **XAMPP Control Panel** and start the **MySQL** (and **Apache**, if accessing phpMyAdmin via browser) modules.
+2. Open **phpMyAdmin** by navigating to:
+   ```text
+   http://localhost/phpmyadmin/
+   ```
+3. Create a new database named:
+   ```text
+   lms_java
+   ```
+   Set the collation to `utf8mb4_general_ci` (or `utf8mb4_unicode_ci`).
+4. Select the `lms_java` database, go to the **Import** tab, choose the provided SQL file (`lms_java.sql`), and click **Go / Import**.
+5. Verify that all **11 tables** are created:
+   `admin`, `assignment`, `course`, `course_enrollments`, `grade`, `lm_system`, `material`, `student`, `submission`, `teacher`, and `user`.
+6. Verify the connection settings in `DatabaseConnection.java`:
+   ```java
+   private static final String URL = "jdbc:mysql://localhost:3306/lms_java";
+   private static final String USER = "root";
+   private static final String PASSWORD = "";
+   ```
+   > **Note:** If your local XAMPP MySQL server runs on port `3307` instead of `3306`, update the port number in the `URL` accordingly. Also update `USER` and `PASSWORD` if you have set a MySQL root password.
+
+---
+
+### 3. Install Required Dependencies
+1. Ensure the JDK is properly configured by verifying in the terminal:
+   ```bash
+   java -version
+   javac -version
+   ```
+2. Download or locate the **MySQL JDBC Driver (Connector/J)** `.jar` file (e.g., `mysql-connector-j-8.x.x.jar`).
+3. Add the `.jar` file to the project’s classpath:
+   - Place the `.jar` inside a `lib/` folder in the project directory.
+   - In **Visual Studio Code**, open the **Java Projects** sidebar, expand **Referenced Libraries**, and add the Connector/J `.jar`.
+4. Ensure the **Java Extension Pack** is installed in Visual Studio Code to support compilation and execution.
+5. Verify that the driver class is loaded in `DatabaseConnection.java`:
+   ```java
+   Class.forName("com.mysql.cj.jdbc.Driver");
+   ```
+
+---
+
+### 4. Run the Application
+1. In Visual Studio Code, open `Main.java` located in the source directory.
+2. Click the **Run** button (or execute via terminal: `java Main`).
+3. The **LMS – User Login** window (`LoginFrame`) will appear.
+4. Log in using valid credentials stored in the `user` table of the `lms_java` database (e.g., Teacher account: `smith@univ.edu` with its corresponding password).
+5. Upon successful authentication, the system automatically routes the session to the appropriate dashboard:
+   - **Admin Dashboard** (`AdminFrame`)
+   - **Teacher Portal** (`TeacherGUI`)
+   - **Student Portal** (`StudentGUI`)
+
+---
+
+### Troubleshooting Notes
+- **Driver Not Found Error:** Ensure the MySQL Connector/J `.jar` is correctly added to the referenced libraries/classpath.
+- **Database Connection Error:** Confirm that the XAMPP MySQL service is running and that the port number in `DatabaseConnection.java` matches the active MySQL port.
+- **Access Denied Error:** Confirm that the `USER` and `PASSWORD` constants in `DatabaseConnection.java` match your local MySQL configuration.
 
 
