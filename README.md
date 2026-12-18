@@ -796,4 +796,22 @@ Before proceeding, ensure the following software is installed:
 - **Database Connection Error:** Confirm that the XAMPP MySQL service is running and that the port number in `DatabaseConnection.java` matches the active MySQL port.
 - **Access Denied Error:** Confirm that the `USER` and `PASSWORD` constants in `DatabaseConnection.java` match your local MySQL configuration.
 
+<h2 align="center">Known Limitations</h2>
 
+- **No Delete on Upload Course Material (Teacher Portal):** The *Manage Course Materials* window allows uploading, viewing, and downloading files, but lacks a **Delete** button to remove uploaded materials.
+- **No Delete Command in Create Assignment (Teacher Portal):** The *Manage Assignment Blueprints* module allows adding, editing, and refreshing assignments, but does not provide a **Delete** button to remove assignments.
+- **No Dedicated Edit/Delete in Grade Student Submission:** The grading dashboard displays student grades but does not provide direct **Edit** or **Delete** buttons in the main toolbar; scores must be overwritten via the existing grade dialog.
+- **Local Database Assumption:** Assumes a local XAMPP MariaDB/MySQL server (`localhost:3306`) with default credentials (`root`, empty password).
+- **Plain-Text Credentials:** Passwords are stored and compared in plain text in the `user` table.
+- **LONGBLOB Storage:** Uploaded files are stored directly inside the database, which may affect performance and storage size as data grows.
+- **No Course Unenroll:** Students can join a class but cannot drop/unenroll from a course.
+
+<h2 align="center">Future Improvements</h2>
+
+- **Add Delete/Update Actions for Materials and Assignments:** Implement confirmation prompts and `DELETE` queries for materials and assignment blueprints.
+- **Explicit Grading Controls:** Add **Edit**, **Delete/Clear**, and **View Submission Link** buttons to the grading dashboard.
+- **Teacher-Scoped Grading View:** Restrict the grading list to courses owned by the logged-in teacher.
+- **Password Encryption:** Hash passwords using BCrypt or SHA-256.
+- **External File Storage:** Store files on disk or cloud storage and keep only file paths in the database.
+- **Admin User & Course Management:** Allow admins to create, edit, and deactivate users, courses, and enrollments.
+- **Grade Export:** Add CSV/PDF export for grade reports and class lists.
