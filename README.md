@@ -651,3 +651,59 @@ The Learning Management System (LMS) was developed as a Java desktop application
 | **IDE** | Visual Studio Code (with Java Extension Pack) |
 | **Local Server Environment** | XAMPP (MariaDB, PHP 8.2.12) |
 | **Database Management Tool** | phpMyAdmin 5.2.1 |
+<h2 align="center">Software Design</h2>
+
+The Learning Management System (LMS) was designed using an **Object-Oriented Design (OOD)** approach and implemented as a standalone Java desktop application using **Java Swing/AWT** for the user interface and **JDBC** for database connectivity.
+
+### 1. System Architecture
+The system follows a **desktop client–server (two-tier logical / three-tier conceptual) architecture**:
+- **Client Tier (Presentation):** Java Swing windows and dialogs (`LoginFrame`, `AdminFrame`, `TeacherGUI`, `StudentGUI`, and shared modal dialogs) that capture user input and display data.
+- **Application Logic Tier (Business/Workflow):** Role-based domain classes (`User`, `Student`, `Teacher`, `Admin`, `Course`) and workflow helper classes (`JoinClasses`, `TeacherJoinClass`, `CreateAssignment`, `GradeSubmission`, `SubmitAssignment`, `UploadMaterial`, `EditClassLink`).
+- **Data Tier (Persistence):** A local **MariaDB/MySQL** database (`lms_java`) accessed directly through JDBC via a centralized `DatabaseConnection` utility class.
+
+All database communication is local (`localhost:3306`) and executed through parameterized SQL queries.
+
+### 2. Layered Architecture & MVC Pattern
+The codebase is organized into logical layers with clear separation of concerns:
+
+| Layer | Responsibility | Example Classes |
+|---|---|---|
+| **Presentation (View)** | Renders frames, tables, forms, and dialogs; captures user events | `BaseFrame`, `LoginFrame`, `AdminFrame`, `TeacherGUI`, `StudentGUI`, `ManageMaterialsFrame` |
+| **Controller / Workflow** | Handles button events, validates input, coordinates workflows, and triggers UI dialogs | `JoinClasses`, `TeacherJoinClass`, `CreateAssignment`, `GradeSubmission`, `SubmitAssignment`, `EditClassLink`, `UploadMaterial` |
+| **Domain / Model** | Represents core institutional entities and session identity | `User`, `Student`, `Teacher`, `Admin`, `Course` |
+| **Data Access / Persistence** | Establishes JDBC connections and executes CRUD queries | `DatabaseConnection` + inline `PreparedStatement` / `ResultSet` logic |
+
+A lightweight **MVC (Model–View–Controller)** pattern is applied in Swing:
+- **Model:** Domain classes (`User`, `Course`) and `DefaultTableModel` instances populated from `ResultSet` data.
+- **View:** `JFrame`, `JDialog`, `JTable`, `JTextField`, and `JOptionPane` components.
+- **Controller:** `ActionListener` and `MouseAdapter` handlers that invoke workflow/helper classes and refresh views.
+
+Read-only tables (`isCellEditable` returning `false`) and non-editable key fields (`setEditable(false)` for Student ID and Course ID) enforce view-level data integrity.
+
+### 3. Design Patterns Used
+- **Template Method / Abstract Base Pattern:** `BaseFrame` is an abstract class extending `JFrame` that standardizes window title, size, centering, close operation, layout, and provides a reusable `showMessage()` helper.
+- **Factory / Connection Utility Pattern:** `DatabaseConnection.getConnection()` centralizes driver loading (`com.mysql.cj.jdbc.Driver`) and connection creation.
+- **Facade / Controller Pattern:** Classes such as `JoinClasses`, `TeacherJoinClass`, `SubmitAssignment`, and `Course` encapsulate multi-step database lookups, validations, and dialog interactions behind simple static method calls.
+- **Observer Pattern (Event-Driven):** Swing listeners (`ActionListener`, `MouseAdapter`) decouple UI events (button clicks, table cell clicks) from backend workflows.
+- **Polymorphic Role Routing (Factory-like dispatch):** `LoginFrame` authenticates against the `user` table (joined with `teacher`, `student`, and `admin`) and dispatches to the appropriate role dashboard at runtime.
+- **Shared Component Reuse:** `Course.showClassLinkDialog()` is reused across Student, Teacher, and Admin flows; `ManageMaterialsFrame` is shared by Teacher and Admin portals.
+
+### 4. Class Design
+- **GUI Inheritance Hierarchy:**  
+  `JFrame` → `BaseFrame` (abstract) → `LoginFrame`, `AdminFrame`, `TeacherGUI`, `StudentGUI`
+- **Domain Hierarchy:**  
+  - `User` (base class: `id`, `name`, `email`, `role`) → `Student` (`studentId`), `Teacher` (`teacherId`)  
+  - `Admin` is implemented as a dedicated role class (`id`, `name`, `email`, `adminId`) paired with `AdminFrame`.
+  - `Course` models course details (`id`, `name`, `code`, `description`) and provides static enrollment (`enrollStudent`) and class-link lookup/display (`showClassLink`, `showClassLinkDialog`) methods.
+- **Workflow / Dialog Classes:**  
+  `CreateAssignment`, `GradeSubmission`, `SubmitAssignment`, `UploadMaterial`, `EditClassLink`, `JoinClasses`, `TeacherJoinClass`, and `ManageMaterialsFrame` handle specific administrative, teaching, and student operations.
+- **Persistence Class:**  
+  `DatabaseConnection` provides the single entry point for JDBC connections.
+
+### 5. Object-Oriented Principles Applied
+- **Encapsulation:** Entity attributes in `User`, `Student`, `Teacher`, `Admin`, and `Course` are declared `private` and accessed through public getters. `JPasswordField` is used for credential input, and UI tables/forms prevent unauthorized cell edits.
+- **Abstraction:** `BaseFrame` abstracts common window setup and dialog messaging; workflow classes expose simple static methods that hide complex JDBC and validation steps.
+- **Inheritance:** `Student` and `Teacher` inherit common identity attributes from `User`; all major frames inherit window behavior from `BaseFrame`.
+- **Polymorphism:** A single login flow resolves the authenticated user’s role and dynamically launches the appropriate role-specific dashboard and functionality.
+- **Code Reusability / DRY Principle:** Shared dialogs (`showClassLinkDialog`), shared material management (`ManageMaterialsFrame`), and shared connection logic (`DatabaseConnection`) avoid duplicate code across roles.
+- **Defensive Programming & Data Integrity:** `PreparedStatement` is used throughout to prevent SQL injection; checks prevent duplicate enrollments, invalid grade ranges (0–100), null class links, missing files, and accidental overwrites; try-with-resources ensures connections and statements are closed automatically.
