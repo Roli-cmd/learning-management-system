@@ -604,3 +604,50 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
+## Technologies Used
+
+The Learning Management System (LMS) was developed as a Java desktop application using the following technologies, frameworks, libraries, databases, APIs, and tools:
+
+### 1. Programming Language and Core Technology
+* **Java (JDK – Java Development Kit):** The primary programming language and runtime environment used to develop, compile, and execute the application. The system implements Object-Oriented Programming (OOP) principles, including encapsulation, abstraction (e.g., `BaseFrame`), and inheritance (e.g., `User` → `Student`, `Teacher`).
+
+### 2. Framework
+* **Java Swing / Abstract Window Toolkit (AWT):** The standard Java desktop GUI framework used to build the entire graphical user interface, including login forms, role-based dashboards, data tables, modal dialogs, and file selection windows. No external third-party frameworks (such as Spring Boot or Hibernate) were used.
+
+### 3. Libraries and APIs
+* **Java Swing (`javax.swing.*`, `javax.swing.table.*`, `javax.swing.filechooser.*`):** Used for GUI components such as `JFrame`, `JPanel`, `JButton`, `JLabel`, `JTable`, `JDialog`, `JOptionPane`, `JFileChooser`, `FileNameExtensionFilter`, and `DefaultTableModel`.
+* **Java AWT (`java.awt.*`, `java.awt.event.*`):** Used for layout managers (`BorderLayout`, `GridLayout`, `GridBagLayout`, `FlowLayout`), styling (`Color`, `Font`, `Cursor`, `Dimension`, `Insets`), and event handling (`ActionListener`, `MouseAdapter`, `MouseEvent`).
+* **Java Database Connectivity API (`java.sql.*`):** Used for all database operations, including establishing connections (`DriverManager`, `Connection`), executing parameterized SQL queries (`PreparedStatement`), processing query results (`ResultSet`), and handling timestamps and data types (`Timestamp`, `Types`, `SQLException`).
+* **Java I/O and NIO (`java.io.*`, `java.nio.file.*`):** Used for reading uploaded assignment and course material files (`File`, `Files.readAllBytes`) and writing downloaded files to disk (`FileOutputStream`).
+* **Desktop and URI APIs (`java.awt.Desktop`, `java.net.URI`):** Used to launch external web browsers directly to course class links.
+* **Clipboard API (`java.awt.datatransfer.*`, `java.awt.Toolkit`):** Used to copy course class links to the system clipboard (`StringSelection`).
+
+### 4. Database
+* **MariaDB / MySQL Server (Version 10.4.32-MariaDB):** The relational database management system used to store all application data.
+* **Database Name:** `lms_java`
+* **Storage Engine:** InnoDB
+* **Character Set / Collation:** `utf8mb4` / `utf8mb4_general_ci`
+* **Tables (11):** `admin`, `assignment`, `course`, `course_enrollments`, `grade`, `lm_system`, `material`, `student`, `submission`, `teacher`, and `user`.
+* **Data Types:** `VARCHAR`, `DATETIME`, `TIMESTAMP`, `TEXT`, numeric types for grades, and `LONGBLOB` for storing binary file attachments (assignments and materials).
+
+### 5. Database Driver
+* **MySQL JDBC Driver (Connector/J):** Included as an external `.jar` dependency and loaded via `Class.forName("com.mysql.cj.jdbc.Driver")` to enable communication between the Java application and the MariaDB/MySQL server.
+* **Connection Configuration (`DatabaseConnection.java`):** Centralized database utility connecting to `jdbc:mysql://localhost:3306/lms_java` using local XAMPP default credentials (`root` with an empty password).
+
+### 6. Development Tools and Environment
+* **Visual Studio Code:** The Integrated Development Environment (IDE) used to write, edit, and manage the Java source files, configured with the **Java Extension Pack**.
+* **XAMPP:** The local server environment providing the MariaDB/MySQL database service and PHP 8.2.12 runtime during development and testing.
+* **phpMyAdmin (Version 5.2.1):** The web-based database administration tool bundled with XAMPP, used to create, structure, and manage the `lms_java` database, its 11 tables, and SQL import/export operations.
+
+### Summary Table
+
+| Category | Technology / Tool Used |
+| :--- | :--- |
+| **Programming Language** | Java (JDK) |
+| **GUI Framework** | Java Swing / AWT |
+| **Libraries & APIs** | Swing, AWT, JDBC API, Java I/O & NIO, Desktop/URI, Clipboard API |
+| **Database** | MariaDB 10.4.32-MariaDB (`lms_java`, InnoDB, `utf8mb4`, 11 tables) |
+| **Database Driver** | MySQL JDBC Driver (Connector/J) |
+| **IDE** | Visual Studio Code (with Java Extension Pack) |
+| **Local Server Environment** | XAMPP (MariaDB, PHP 8.2.12) |
+| **Database Management Tool** | phpMyAdmin 5.2.1 |
