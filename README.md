@@ -708,19 +708,6 @@ Read-only tables (`isCellEditable` returning `false`) and non-editable key field
 - **Code Reusability / DRY Principle:** Shared dialogs (`showClassLinkDialog`), shared material management (`ManageMaterialsFrame`), and shared connection logic (`DatabaseConnection`) avoid duplicate code across roles.
 - **Defensive Programming & Data Integrity:** `PreparedStatement` is used throughout to prevent SQL injection; checks prevent duplicate enrollments, invalid grade ranges (0–100), null class links, missing files, and accidental overwrites; try-with-resources ensures connections and statements are closed automatically.
 
-## Installation and Setup Instructions
-
-### Prerequisites
-- **Java Development Kit (JDK)** (JDK 8 or higher)
-- **Visual Studio Code** with the **Java Extension Pack**
-- **XAMPP** (MariaDB/MySQL and phpMyAdmin)
-- **MySQL JDBC Driver (Connector/J)** `.jar` file
-
-### 1. Clone the Repository
-```bash
-git clone <repository-url>
-cd lms_java
-
 
 
 
