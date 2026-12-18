@@ -604,7 +604,7 @@ Now that we are successfully authenticated, the system routes us to the Admin Da
     </td>
   </tr>
 </table>
-## Technologies Used
+<h2 align="center">Technologies Used</h2>
 
 The Learning Management System (LMS) was developed as a Java desktop application using the following technologies, frameworks, libraries, databases, APIs, and tools:
 
