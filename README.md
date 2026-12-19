@@ -822,7 +822,7 @@ A full walkthrough of the Learning Management System (LMS) is available on YouTu
 <h2 align="center">Video Demonstration & Project Resources</h2>
 
 * **YouTube Demo:** [Java Desktop Learning Management System](https://www.youtube.com/watch?v=VFnmydxSGrk)
-* **Google Drive Folder:** [Project Files, Documentation, UML Diagrams, SQL & Presentation](https://drive.google.com/drive/folders/1jwiKKiUnnBt4jV8ZizyJR9En0--Xo_Gf)
+* **Google Drive Folder:** [Project Files, Documentation & SQL](https://drive.google.com/drive/folders/1jwiKKiUnnBt4jV8ZizyJR9En0--Xo_Gf)
 
 ### Video Preview
 [![Java Desktop Learning Management System](https://img.youtube.com/vi/VFnmydxSGrk/0.jpg)](https://www.youtube.com/watch?v=VFnmydxSGrk)
