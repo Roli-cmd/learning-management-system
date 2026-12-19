@@ -815,3 +815,12 @@ Before proceeding, ensure the following software is installed:
 - **External File Storage:** Store files on disk or cloud storage and keep only file paths in the database.
 - **Admin User & Course Management:** Allow admins to create, edit, and deactivate users, courses, and enrollments.
 - **Grade Export:** Add CSV/PDF export for grade reports and class lists.
+- <h2 align="center">Video Demonstration</h2>
+
+A full walkthrough of the Learning Management System (LMS) is available on YouTube:
+
+* **Video Title:** Java Desktop Learning Management System
+* **Watch Here:** [https://www.youtube.com/watch?v=VFnmydxSGrk](https://www.youtube.com/watch?v=VFnmydxSGrk)
+
+### Embedded Preview
+[![Java Desktop Learning Management System](https://img.youtube.com/vi/VFnmydxSGrk/0.jpg)](https://www.youtube.com/watch?v=VFnmydxSGrk)
